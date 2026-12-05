@@ -17,7 +17,7 @@ def check_variable(out_input):
         return False
     elif out_input in keyword.kwlist:
         return False
-    elif "__" in out_input:
+    elif len(out_input) > 1 and all(i == "_" for i in out_input):
         return False
     else:
         return True
